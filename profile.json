@@ -1,15 +1,15 @@
 {
   "version": 1,
   "login": "krinix1337",
-  "seed": "#2BB3C0",
+  "seed": "#FF8A3D",
   "seedFromAvatar": false,
   "scheme": "vibrant",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
-    "wave",
     "socials",
+    "wave",
     "about",
     "stack",
     "projects",
@@ -18,23 +18,23 @@
     "buttons"
   ],
   "hidden": [
-    "socials",
-    "streak"
+    "streak",
+    "buttons"
   ],
   "hero": {
     "greeting": "Привет, я",
     "name": "",
-    "subtitle": "Делаю полезные программы)",
+    "subtitle": "Делаю интерфейсы и небольшие полезные утилиты.",
     "typing": true,
     "avatarShape": "pill",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Dubai - Mocha island"
+        "label": "Dubai - Mocha Island"
       },
       {
-        "icon": "brand:claudecode",
-        "label": "вайбкодер, но для себя"
+        "icon": "brand:googlegemini",
+        "label": "Вайбкодер)"
       }
     ]
   },
@@ -43,11 +43,11 @@
     "items": [
       {
         "icon": "person",
-        "label": "Делаю программы, которые могут помочь"
+        "label": "Разработчик и дизайнер"
       },
       {
-        "icon": "brand:githubsponsors",
-        "label": "Нравиться заниматься этим"
+        "icon": "code",
+        "label": "Нравится заниматься этим"
       },
       {
         "icon": "palette",
@@ -72,6 +72,10 @@
           {
             "icon": "brand:python",
             "label": "Python"
+          },
+          {
+            "icon": "brand:googlegemini",
+            "label": "Google Gemini"
           }
         ]
       },
@@ -83,11 +87,11 @@
             "label": "Git"
           },
           {
-            "icon": "brand:claudecode",
-            "label": "Claude"
+            "icon": "brand:vscodium",
+            "label": "Visual Studio Code"
           },
           {
-            "icon": "brand:soundcloud",
+            "icon": "brand:youtubemusic",
             "label": "Music"
           }
         ]
@@ -95,12 +99,8 @@
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "lantern-zapret",
-      "mimikoLauncher",
-      "mimikoPlayer"
-    ],
+    "source": "pinned",
+    "repos": [],
     "overrides": {},
     "empty": "Описания пока нет.",
     "fork": "Fork"
@@ -125,34 +125,31 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "icon": "language",
+        "url": "https://mimiko.fun/"
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://discord.gg/YqwmWWmtm"
       }
     ],
     "variant": "chip",
-    "fill": "tonal",
-    "card": true
+    "fill": "outlined",
+    "card": true,
+    "shape": "soft"
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
         "label": "Мой сайт",
-        "url": "https://mimiko.fun",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
-        "icon": "brand:discord",
-        "label": "Discord",
-        "url": "https://discord.gg/YqwmWWmtm",
+        "icon": "book_2",
+        "label": "Все репозитории",
+        "url": "",
         "style": "tonal"
       }
     ]
