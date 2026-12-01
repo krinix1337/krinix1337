@@ -1,5 +1,5 @@
 {
- "key": "ea915e80",
+ "key": "fe23ce43",
  "stars": 8,
  "contributions": 145,
  "repos": 3,
@@ -106,9 +106,13 @@
    {
     "c": 1,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
