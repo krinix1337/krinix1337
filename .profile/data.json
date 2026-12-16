@@ -1,6 +1,6 @@
 {
- "key": "454c409f",
- "stars": 13,
+ "key": "d6cc9949",
+ "stars": 14,
  "contributions": 149,
  "repos": 3,
  "followers": 2,
@@ -111,9 +111,13 @@
    {
     "c": 0,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -129,7 +133,7 @@
    "url": "https://github.com/krinix1337/lantern-zapret",
    "text": "Lantern — лёгкий GUI-менеджер для zapret (winws), zapret 2 (winws2) и tg-ws-proxy. Discord, YouTube и Telegram снова работают — одной кнопкой, без консоли и BAT-файлов.",
    "fork": false,
-   "stars": 6,
+   "stars": 7,
    "language": "C#",
    "topics": [
     "bypass",
@@ -166,6 +170,25 @@
  ],
  "all": [
   {
+   "name": "lantern-zapret",
+   "url": "https://github.com/krinix1337/lantern-zapret",
+   "text": "Lantern — лёгкий GUI-менеджер для zapret (winws), zapret 2 (winws2) и tg-ws-proxy. Discord, YouTube и Telegram снова работают — одной кнопкой, без консоли и BAT-файлов.",
+   "fork": false,
+   "stars": 7,
+   "language": "C#",
+   "topics": [
+    "bypass",
+    "csharp",
+    "discord",
+    "dpi-bypass",
+    "windows",
+    "winws",
+    "wpf",
+    "youtube",
+    "zapret"
+   ]
+  },
+  {
    "name": "mimikoPlayer",
    "url": "https://github.com/krinix1337/mimikoPlayer",
    "text": "mimikoPlayer — неофициальный музыкальный плеер для Android: Яндекс Музыка, SoundCloud и свои файлы в одной очереди. Волна, коллекция, караоке, кроссфейд, эквалайзер.",
@@ -183,25 +206,6 @@
     "music-player",
     "riverpod",
     "yandex-music"
-   ]
-  },
-  {
-   "name": "lantern-zapret",
-   "url": "https://github.com/krinix1337/lantern-zapret",
-   "text": "Lantern — лёгкий GUI-менеджер для zapret (winws), zapret 2 (winws2) и tg-ws-proxy. Discord, YouTube и Telegram снова работают — одной кнопкой, без консоли и BAT-файлов.",
-   "fork": false,
-   "stars": 6,
-   "language": "C#",
-   "topics": [
-    "bypass",
-    "csharp",
-    "discord",
-    "dpi-bypass",
-    "windows",
-    "winws",
-    "wpf",
-    "youtube",
-    "zapret"
    ]
   },
   {
