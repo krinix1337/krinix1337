@@ -1,6 +1,6 @@
 {
- "key": "73966ee7",
- "stars": 14,
+ "key": "75c4a77c",
+ "stars": 15,
  "contributions": 149,
  "repos": 3,
  "followers": 2,
@@ -160,7 +160,7 @@
    "url": "https://github.com/krinix1337/mimikoPlayer",
    "text": "mimikoPlayer — неофициальный музыкальный плеер для Android: Яндекс Музыка, SoundCloud и свои файлы в одной очереди. Волна, коллекция, караоке, кроссфейд, эквалайзер.",
    "fork": false,
-   "stars": 6,
+   "stars": 7,
    "language": "Dart",
    "topics": [
     "android",
@@ -178,6 +178,26 @@
  ],
  "all": [
   {
+   "name": "mimikoPlayer",
+   "url": "https://github.com/krinix1337/mimikoPlayer",
+   "text": "mimikoPlayer — неофициальный музыкальный плеер для Android: Яндекс Музыка, SoundCloud и свои файлы в одной очереди. Волна, коллекция, караоке, кроссфейд, эквалайзер.",
+   "fork": false,
+   "stars": 7,
+   "language": "Dart",
+   "topics": [
+    "android",
+    "drift",
+    "flutter",
+    "just-audio",
+    "karaoke",
+    "material-you",
+    "material3",
+    "music-player",
+    "riverpod",
+    "yandex-music"
+   ]
+  },
+  {
    "name": "lantern-zapret",
    "url": "https://github.com/krinix1337/lantern-zapret",
    "text": "Lantern — лёгкий GUI-менеджер для zapret (winws), zapret 2 (winws2) и tg-ws-proxy. Discord, YouTube и Telegram снова работают — одной кнопкой, без консоли и BAT-файлов.",
@@ -194,26 +214,6 @@
     "wpf",
     "youtube",
     "zapret"
-   ]
-  },
-  {
-   "name": "mimikoPlayer",
-   "url": "https://github.com/krinix1337/mimikoPlayer",
-   "text": "mimikoPlayer — неофициальный музыкальный плеер для Android: Яндекс Музыка, SoundCloud и свои файлы в одной очереди. Волна, коллекция, караоке, кроссфейд, эквалайзер.",
-   "fork": false,
-   "stars": 6,
-   "language": "Dart",
-   "topics": [
-    "android",
-    "drift",
-    "flutter",
-    "just-audio",
-    "karaoke",
-    "material-you",
-    "material3",
-    "music-player",
-    "riverpod",
-    "yandex-music"
    ]
   },
   {
